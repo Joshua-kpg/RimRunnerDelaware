@@ -1,4 +1,29 @@
 {
  "about": "RimRunnerDelaware 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "728d12e7-6ec8-490c-bfa7-f43a7cb35ad7": {
+   "awayMp": "849b889f-45a5-4ebc-9fc3-95b52193171e",
+   "awayScore": 26,
+   "date": "2026-12-01",
+   "forfeit": false,
+   "homeMp": "2d9b00e6-db56-4235-8765-d1b0a6a1e02b",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "edc51a2a-d4e6-4fcc-8c2b-f5c6e13c628d": {
+   "awayMp": "100a093c-3513-4717-8d76-59de39a8e51d",
+   "awayScore": 65,
+   "date": "2026-12-01",
+   "forfeit": false,
+   "homeMp": "5376efd4-bd09-4bc0-b701-3022f8e986b5",
+   "homeScore": 76,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  }
+ }
 }
