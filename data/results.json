@@ -1,6 +1,19 @@
 {
  "about": "RimRunnerDelaware 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "072dadca-357d-41e2-85e7-b0265619ee62": {
+   "awayMp": "d5f82c87-6a8f-48d3-9f4a-8953535c6bda",
+   "awayScore": 30,
+   "date": "2026-12-02",
+   "forfeit": false,
+   "gameId": "de26-0012",
+   "homeMp": "625dc62d-f246-4781-ba5e-fde2ca583e9a",
+   "homeScore": 50,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "19022e01-9054-4201-9408-e4282b1d9e84": {
    "awayMp": "3e31bb88-02a0-4836-9033-270f8ca79c00",
    "awayScore": 78,
@@ -84,6 +97,31 @@
    "gameId": "de26-0010",
    "homeMp": "aea7d9c3-3b56-47c0-a08a-a24edfafc540",
    "homeScore": 63,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "d6c5baa7-03a5-4a3b-ae54-a7d14a58f214": {
+   "awayMp": "633abe35-98de-4826-9b89-8b48ffb07f7b",
+   "awayScore": 65,
+   "date": "2026-12-03",
+   "forfeit": false,
+   "homeMp": "2d9b00e6-db56-4235-8765-d1b0a6a1e02b",
+   "homeScore": 32,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "ea636e80-a20b-471d-8512-104cf8d7ef8e": {
+   "awayMp": "1c21dc37-cfe8-4cb6-8e3f-3c9f202e5397",
+   "awayScore": 48,
+   "date": "2026-12-03",
+   "forfeit": false,
+   "gameId": "de26-0017",
+   "homeMp": "753acf64-ea37-45fd-b167-dbf121c63500",
+   "homeScore": 57,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
