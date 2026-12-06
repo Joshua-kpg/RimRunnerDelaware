@@ -1,6 +1,21 @@
 {
  "about": "RimRunnerDelaware 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "0220e97e-22e8-4cf2-8da5-c5bb3d56e28b": {
+   "awayMp": "8b33081a-fbad-412c-b892-45e778f444b2",
+   "awayScore": 55,
+   "date": "2026-12-05",
+   "forfeit": false,
+   "gameId": "de26-x003",
+   "gameType": "non-conference",
+   "homeMp": "2e0b8884-bb01-4ffa-9606-4b47897f2e93",
+   "homeScore": 66,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "04cd2493-1b18-49f2-bc32-a3b0e8de413a": {
    "awayMp": "ac42e762-d6b2-48fc-9e86-7a8747bbe242",
    "awayScore": 31,
@@ -91,6 +106,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "5531a1a0-1b47-493f-9491-c8f7979d95cb": {
+   "awayMp": "42749d18-e186-4f1c-83dc-49b67e124b89",
+   "awayScore": 44,
+   "date": "2026-12-05",
+   "forfeit": false,
+   "homeMp": "12fb6f8b-d828-4228-89ec-d3b686c490b4",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "5c183146-8424-46f9-a5d5-dccf9bb035a4": {
    "awayMp": "cda7f154-abc2-4fbf-bc01-cb4e9db62532",
    "awayScore": 48,
@@ -166,6 +193,18 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "b019a31a-4086-4589-ad96-a3c123a2b1a3": {
+   "awayMp": "0bd8e6f2-a17b-4862-a67d-3730e26df830",
+   "awayScore": 61,
+   "date": "2026-12-05",
+   "forfeit": false,
+   "homeMp": "2d9e1c05-017c-4c98-bab2-f3999b8f1ba2",
+   "homeScore": 46,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "b076ec6c-3682-45da-9034-77359201bf99": {
    "awayMp": "6ec0b6f5-3b17-41ea-ad11-1176df9982f2",
    "awayScore": 49,
@@ -191,6 +230,21 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "cb7a1dd5-f96a-4f7e-9f50-27ee85760c69": {
+   "awayMp": "8b33081a-fbad-412c-b892-45e778f444b2",
+   "awayScore": 63,
+   "date": "2026-12-04",
+   "forfeit": false,
+   "gameId": "de26-x002",
+   "gameType": "non-conference",
+   "homeMp": "8a7cea78-9d69-4e24-9c75-d8cf1a6b6371",
+   "homeScore": 58,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "d0d61f1a-fbb0-4e5f-aa2a-842a64454652": {
    "awayMp": "5d0118f5-b434-4e1b-b780-98e57a8ca57d",
