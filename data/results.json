@@ -950,6 +950,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "a9a60648-0e15-40a0-aa4f-339dcac61e7d": {
+   "awayMp": "11e61c4c-4562-4f79-b148-feffb27f858c",
+   "awayScore": 60,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "de26-0111",
+   "homeMp": "8245040c-1fb8-4270-b788-925112ceed48",
+   "homeScore": 34,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "ac8c1e7b-fea7-4e98-8dfd-eddc9d1a2715": {
    "awayMp": "8958a0fa-53e3-4368-aa7e-555d03dacdcc",
    "awayScore": 70,
