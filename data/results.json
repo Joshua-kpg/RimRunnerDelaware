@@ -1094,6 +1094,21 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "b377e4f0-47a9-4c6c-9950-25ce78643cb1": {
+   "awayMp": "625dc62d-f246-4781-ba5e-fde2ca583e9a",
+   "awayScore": 51,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "de26-x009",
+   "gameType": "conference",
+   "homeMp": "6ec0b6f5-3b17-41ea-ad11-1176df9982f2",
+   "homeScore": 34,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "b9de55a5-088e-4362-a2ad-ce85be22ea71": {
    "awayMp": "633d7d9a-86c1-44fd-9922-40833fd3d906",
    "awayScore": 37,
