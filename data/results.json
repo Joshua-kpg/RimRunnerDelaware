@@ -606,6 +606,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "6604fac8-3137-4f23-9083-564f24d89956": {
+   "awayMp": "3d92dc7c-589c-4ea7-9d94-a574ee801960",
+   "awayScore": 50,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "de26-0119",
+   "homeMp": "ae335593-cabc-4068-a9f8-1a447ce577c1",
+   "homeScore": 26,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "68ee6455-4643-42c3-9975-782bd4272004": {
    "awayMp": "8245040c-1fb8-4270-b788-925112ceed48",
    "awayScore": 56,
@@ -1055,6 +1068,19 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "away"
+  },
+  "ad311aee-3450-488e-88bd-50793a4529c7": {
+   "awayMp": "41d33d9e-bf14-4076-8de4-16e0d0e5067b",
+   "awayScore": 67,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "de26-0120",
+   "homeMp": "0a08fa03-2189-4dd7-9bbe-df0536eced74",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
    "winner": "away"
   },
   "b019a31a-4086-4589-ad96-a3c123a2b1a3": {
@@ -1607,6 +1633,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "ef6b4677-6fed-42ae-b0b4-ee329f9d3830": {
+   "awayMp": "a3081df7-8424-4f75-8c25-d361c3a196ba",
+   "awayScore": 52,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "de26-0121",
+   "homeMp": "1f145f74-4f41-4e03-bdee-8ee22121d2c3",
+   "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "efc33866-a6d6-459e-ab89-1105ff4a849a": {
    "awayMp": "e6dccde4-f893-448f-bbf4-be2318856f19",
    "awayScore": 19,
@@ -1643,6 +1682,18 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "home"
+  },
+  "f18affda-2c32-4ded-806c-13fbf0d46e43": {
+   "awayMp": "855cb08b-8d01-40c3-b411-eb1fe359e283",
+   "awayScore": 60,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "homeMp": "670c8404-536f-4793-9cfe-e425dcd2f431",
+   "homeScore": 81,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "home"
   },
   "f35eff19-9f14-4155-aa58-c7fa0d7a4d07": {
